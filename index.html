@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flame Wolf Channels — All your web apps and accounts in one window</title>
+  <meta name="description" content="Free and open source desktop app for Windows, macOS and Linux. Put Gmail, WhatsApp, Slack, Teams, Notion and any website in one window, with several Google accounts signed in at the same time." />
+  <meta name="theme-color" content="#0e0a09" />
+  <meta name="color-scheme" content="dark" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Flame Wolf Channels" />
+  <meta property="og:description" content="All your web apps and accounts in one window. Free and open source for Windows, macOS and Linux." />
+  <meta property="og:image" content="https://lobow.github.io/FlameWolfChannelsWeb/assets/og-image.jpg" />
+  <meta property="og:url" content="https://lobow.github.io/FlameWolfChannelsWeb/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preload" as="image" href="assets/logo-512.webp" />
+  <link rel="preconnect" href="https://api.github.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Flame Wolf Channels",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Windows, macOS, Linux",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "downloadUrl": "https://github.com/Lobow/FlameWolfChannels/releases/latest",
+    "author": { "@type": "Person", "name": "Felipe - Lobão", "url": "https://github.com/Lobow/" }
+  }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+      <symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" d="M0 3.449 9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></symbol>
+      <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></symbol>
+      <symbol id="i-linux" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 1.5c-2.6 0-4.1 2.1-4.1 4.7 0 1.5-.6 2.6-1.6 4.1S3.9 13.9 3.9 16.5c0 1.2.4 2 1 2.6-.6.8-.9 1.6-.5 2.2.6.9 2.5.6 4 .3.8.3 1.9.5 3.6.5s2.8-.2 3.6-.5c1.5.3 3.4.6 4-.3.4-.6.1-1.4-.5-2.2.6-.6 1-1.4 1-2.6 0-2.6-1.4-4.7-2.4-6.2S16.1 7.7 16.1 6.2c0-2.6-1.5-4.7-4.1-4.7zM10.4 5.2a.95 1.15 0 1 1 0 2.3a.95 1.15 0 1 1 0-2.3zM13.6 5.2a.95 1.15 0 1 1 0 2.3a.95 1.15 0 1 1 0-2.3zM12 10.4c-2 0-3.5 2.6-3.5 5.6 0 2.5 1.5 4 3.5 4s3.5-1.5 3.5-4c0-3-1.5-5.6-3.5-5.6z"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>
+      <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2a2 2 0 0 0-1.5 3.3A1.6 1.6 0 0 1 12 22z"/><circle cx="7.5" cy="10.5" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16.5" cy="10.5" r="1"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+      <symbol id="i-keyboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+      <symbol id="i-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 2 1.88 1.88M14.12 3.88 16 2M9 7.13v-1a3 3 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6M12 20v-9M6.53 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Flame Wolf Channels">
+        <img src="assets/logo-96.webp" alt="" width="36" height="36" />
+        <span>Flame Wolf <strong>Channels</strong></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features" data-i18n="nav.features">Features</a></li>
+        <li><a href="#how-it-works" data-i18n="nav.usage">How to use</a></li>
+        <li><a href="#download" data-i18n="nav.download">Download</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="https://github.com/Lobow/FlameWolfChannels" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-github"/></svg>
+          <span class="hide-sm">GitHub</span>
+          <span class="star-count" id="star-count" hidden></span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <a class="pill" id="release-pill" href="https://github.com/Lobow/FlameWolfChannels/releases/latest" target="_blank" rel="noopener">
+            <span class="pill-dot"></span>
+            <span data-i18n="hero.pill">Free &amp; open source</span>
+            <span class="pill-sep">·</span>
+            <span id="pill-version">v0.1.0</span>
+            <svg class="icon icon-xs"><use href="#i-arrow"/></svg>
+          </a>
+          <h1>
+            <span data-i18n="hero.title1">All your web apps.</span><br />
+            <span class="fire-text" data-i18n="hero.title2">Every account. One window.</span>
+          </h1>
+          <p class="lead" data-i18n-html="hero.lead">
+            Gmail, WhatsApp, Slack, Teams, Notion and any website side by side, with <strong>several Google accounts signed in at the same time</strong>, each one in its own isolated browser session.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-fire btn-lg" id="hero-download" href="https://github.com/Lobow/FlameWolfChannels/releases/latest">
+              <svg class="icon" id="hero-os-icon"><use href="#i-download"/></svg>
+              <span class="btn-stack">
+                <span id="hero-download-label" data-i18n="hero.download">Download</span>
+                <small id="hero-download-meta">Windows · macOS · Linux</small>
+              </span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="https://github.com/Lobow/FlameWolfChannels" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-github"/></svg>
+              <span data-i18n="hero.source">View source</span>
+            </a>
+          </div>
+          <p class="hero-alt" id="hero-alt">
+            <span data-i18n="hero.other">Other platforms and versions:</span>
+            <a href="#download" data-i18n="hero.allDownloads">all downloads</a>
+          </p>
+
+          <ul class="platforms" aria-label="Supported platforms">
+            <li><svg class="icon"><use href="#i-windows"/></svg> Windows</li>
+            <li><svg class="icon"><use href="#i-apple"/></svg> macOS</li>
+            <li><svg class="icon"><use href="#i-linux"/></svg> Linux</li>
+          </ul>
+        </div>
+
+        <!-- App mockup (illustrative) -->
+        <div class="hero-visual" aria-hidden="true">
+          <img class="hero-logo" src="assets/logo-512.webp" alt="" width="512" height="512" />
+          <div class="mock">
+            <div class="mock-titlebar">
+              <span></span><span></span><span></span>
+              <em>Flame Wolf Channels</em>
+            </div>
+            <div class="mock-body">
+              <div class="mock-rail">
+                <i class="acc acc-active" style="--c:#ff6a1a">P</i>
+                <i class="acc" style="--c:#3b82f6">W<b>4</b></i>
+                <i class="acc" style="--c:#a855f7">S</i>
+                <i class="acc acc-add">+</i>
+              </div>
+              <div class="mock-side">
+                <div class="mock-side-title" data-i18n="mock.personal">Personal</div>
+                <div class="app app-active"><i style="--c:#ea4335">G</i>Gmail<b>3</b></div>
+                <div class="app"><i style="--c:#25d366">W</i>WhatsApp<b>12</b></div>
+                <div class="app"><i style="--c:#4285f4">C</i>Calendar</div>
+                <div class="app"><i style="--c:#0f9d58">D</i>Drive</div>
+                <div class="app"><i style="--c:#e8e8e8;--t:#111">N</i>Notion</div>
+                <div class="app"><i style="--c:#25d366">W</i>WhatsApp 2 <span class="lock">🔒</span></div>
+                <div class="app app-add" data-i18n="mock.add">+ Add app</div>
+              </div>
+              <div class="mock-main">
+                <div class="mock-search"></div>
+                <div class="mail"><i></i><span class="l1"></span><span class="l2"></span></div>
+                <div class="mail unread"><i></i><span class="l1"></span><span class="l2"></span></div>
+                <div class="mail unread"><i></i><span class="l1"></span><span class="l2"></span></div>
+                <div class="mail"><i></i><span class="l1"></span><span class="l2"></span></div>
+                <div class="mail"><i></i><span class="l1"></span><span class="l2"></span></div>
+                <div class="mail unread"><i></i><span class="l1"></span><span class="l2"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats">
+          <li><strong>24</strong><span data-i18n="stats.apps">catalog apps + any https URL</span></li>
+          <li><strong>∞</strong><span data-i18n="stats.accounts">accounts, each fully isolated</span></li>
+          <li><strong>12</strong><span data-i18n="stats.themes">themes</span></li>
+          <li><strong>100%</strong><span data-i18n="stats.local">local — no cloud, no tracking</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="features.eyebrow">Features</p>
+          <h2 data-i18n="features.title">Built for people who live in the browser</h2>
+          <p data-i18n="features.subtitle">Stop juggling browser profiles and incognito windows. Each account gets its own cookies, storage and cache, so switching is instant.</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="card feature feature-lg">
+            <span class="feature-icon"><svg class="icon"><use href="#i-users"/></svg></span>
+            <h3 data-i18n="f1.title">Multiple accounts, truly isolated</h3>
+            <p data-i18n="f1.text">Create accounts with a name, e-mail, color and photo. Each one has its own persistent browser partition, so you can sign in to a different Google account in each.</p>
+          </article>
+          <article class="card feature feature-lg">
+            <span class="feature-icon"><svg class="icon"><use href="#i-grid"/></svg></span>
+            <h3 data-i18n="f2.title">24 apps in the catalog — or any URL</h3>
+            <p data-i18n="f2.text">Google Workspace, WhatsApp, Telegram, Slack, Discord, Teams, Outlook, Notion, GitHub, Claude and more, with brand icons. Or add any https website.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-lock"/></svg></span>
+            <h3 data-i18n="f3.title">Shared or isolated sessions</h3>
+            <p data-i18n="f3.text">Sign in to Google once and use Gmail, Drive and Calendar — or give an app its own login, like a second WhatsApp in the same account.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-bell"/></svg></span>
+            <h3 data-i18n="f4.title">Unread counters everywhere</h3>
+            <p data-i18n="f4.text">Badges per app and per account, on the dock/taskbar and in the system tray. Do not disturb and per-app mute included.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-palette"/></svg></span>
+            <h3 data-i18n="f5.title">12 themes</h3>
+            <p data-i18n="f5.text">Style the interface your way (default: Graphite). Choose whether websites see Light, Dark or your System appearance.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-keyboard"/></svg></span>
+            <h3 data-i18n="f6.title">Fast and keyboard friendly</h3>
+            <p data-i18n="f6.text">Ctrl/Cmd + 1…9 shortcuts, drag and drop reordering, compact sidebar, on-demand loading and a single instance in the tray.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-globe"/></svg></span>
+            <h3 data-i18n="f7.title">English &amp; Português</h3>
+            <p data-i18n="f7.text">Pick a language or leave it on Automatic to follow your operating system.</p>
+          </article>
+          <article class="card feature">
+            <span class="feature-icon"><svg class="icon"><use href="#i-trash"/></svg></span>
+            <h3 data-i18n="f8.title">Delete means delete</h3>
+            <p data-i18n="f8.text">Removing an account or an isolated app erases all of its session data from disk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="how.eyebrow">How to use</p>
+          <h2 data-i18n="how.title">Up and running in a minute</h2>
+          <p data-i18n="how.subtitle">No sign-up, no server. Install, create an account, add your apps.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <h3 data-i18n="s1.title">Create an account</h3>
+            <p data-i18n-html="s1.text">Click <kbd>+</kbd> on the left rail. Give it a name (e.g. <em>Personal</em>, <em>Work</em>), an optional e-mail, a color and a photo.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <h3 data-i18n="s2.title">Add web apps</h3>
+            <p data-i18n-html="s2.text">Use <em>Add app</em> in the sidebar. Pick one from the <em>Catalog</em> or enter any https URL in <em>Custom</em>, then choose <em>Account session</em> or <em>Isolated session</em>.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <h3 data-i18n="s3.title">Sign in</h3>
+            <p data-i18n="s3.text">Log in inside the web app just like in a browser. The session is saved for that account.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">4</span>
+            <h3 data-i18n="s4.title">Switch instantly</h3>
+            <p data-i18n-html="s4.text">Jump between accounts on the left rail and between apps in the sidebar, or press <kbd>Ctrl/Cmd</kbd> + <kbd>1…9</kbd>.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">5</span>
+            <h3 data-i18n="s5.title">Fine-tune with right-click</h3>
+            <p data-i18n="s5.text">Right-click an app to edit, mute, toggle notifications, disable or remove it. Double-click an account to edit it, change its photo or delete it.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">6</span>
+            <h3 data-i18n="s6.title">Make it yours</h3>
+            <p data-i18n="s6.text">Open Settings (gear icon) to choose the language, theme, web apps appearance and general options.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section class="section" id="download">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow" data-i18n="dl.eyebrow">Download</p>
+          <h2 data-i18n="dl.title">Get Flame Wolf Channels</h2>
+          <p>
+            <span data-i18n="dl.subtitle">Latest release:</span>
+            <a id="dl-release-link" href="https://github.com/Lobow/FlameWolfChannels/releases/latest" target="_blank" rel="noopener"><strong id="dl-version">v0.1.0</strong></a>
+            <span id="dl-date"></span>
+          </p>
+        </header>
+
+        <div class="dl-grid" id="dl-grid">
+          <!-- Filled by script.js; static fallback below for no-JS -->
+          <noscript>
+            <p class="center"><a class="btn btn-fire" href="https://github.com/Lobow/FlameWolfChannels/releases/latest">Download from GitHub Releases</a></p>
+          </noscript>
+        </div>
+
+        <div class="notes card">
+          <h3><svg class="icon"><use href="#i-shield"/></svg> <span data-i18n="notes.title">First launch</span></h3>
+          <p data-i18n="notes.intro">The builds are not code-signed yet, so your system may warn you the first time:</p>
+          <div class="tabs" role="tablist" aria-label="Operating system">
+            <button role="tab" type="button" id="tab-win" aria-controls="panel-win" aria-selected="true" data-os="win"><svg class="icon"><use href="#i-windows"/></svg> Windows</button>
+            <button role="tab" type="button" id="tab-mac" aria-controls="panel-mac" aria-selected="false" data-os="mac" tabindex="-1"><svg class="icon"><use href="#i-apple"/></svg> macOS</button>
+            <button role="tab" type="button" id="tab-linux" aria-controls="panel-linux" aria-selected="false" data-os="linux" tabindex="-1"><svg class="icon"><use href="#i-linux"/></svg> Linux</button>
+          </div>
+          <div role="tabpanel" id="panel-win" aria-labelledby="tab-win" class="tabpanel">
+            <p data-i18n-html="notes.win">If SmartScreen appears, click <strong>More info → Run anyway</strong>.</p>
+          </div>
+          <div role="tabpanel" id="panel-mac" aria-labelledby="tab-mac" class="tabpanel" hidden>
+            <p data-i18n-html="notes.mac">The first time, right-click the app → <strong>Open</strong>. If macOS says the app is damaged, run:</p>
+            <div class="code"><pre><code>xattr -cr "/Applications/Flame Wolf Channels.app"</code></pre><button class="copy" type="button" aria-label="Copy"><svg class="icon"><use href="#i-copy"/></svg></button></div>
+          </div>
+          <div role="tabpanel" id="panel-linux" aria-labelledby="tab-linux" class="tabpanel" hidden>
+            <p data-i18n="notes.linux">Make the AppImage executable and run it:</p>
+            <div class="code"><pre><code>chmod +x flame-wolf-channels-*.AppImage
+./flame-wolf-channels-*.AppImage</code></pre><button class="copy" type="button" aria-label="Copy"><svg class="icon"><use href="#i-copy"/></svg></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY & SECURITY -->
+    <section class="section section-alt" id="privacy">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-i18n="priv.eyebrow">Privacy &amp; security</p>
+          <h2 data-i18n="priv.title">Your data never leaves your computer</h2>
+          <p class="muted" data-i18n="priv.text">No accounts on our side, no telemetry, no cloud sync. Everything lives in your user data folder, readable only by you.</p>
+          <ul class="checklist">
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="sec1">Sandboxed renderer with context isolation, no Node integration and a strict CSP.</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="sec2">Web views get no preload and no Node; other links open in your default browser.</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="sec3">Local backend on loopback only, with a random 256-bit token and anti DNS-rebinding checks.</span></li>
+            <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="sec4">Data folder 0700, files 0600, atomic writes; photos are re-encoded before saving.</span></li>
+          </ul>
+        </div>
+        <div class="card table-card">
+          <h3 data-i18n="priv.where">Where your data is stored</h3>
+          <table>
+            <thead><tr><th data-i18n="priv.os">System</th><th data-i18n="priv.folder">Folder</th></tr></thead>
+            <tbody>
+              <tr><td><svg class="icon"><use href="#i-linux"/></svg> Linux</td><td><code>~/.config/Flame Wolf Channels/</code></td></tr>
+              <tr><td><svg class="icon"><use href="#i-windows"/></svg> Windows</td><td><code>%APPDATA%\Flame Wolf Channels\</code></td></tr>
+              <tr><td><svg class="icon"><use href="#i-apple"/></svg> macOS</td><td><code>~/Library/Application Support/Flame Wolf Channels/</code></td></tr>
+            </tbody>
+          </table>
+          <ul class="files">
+            <li><code>data/database.json</code> — <span data-i18n="priv.db">accounts, web apps and settings</span></li>
+            <li><code>data/avatars/</code> — <span data-i18n="priv.avatars">account photos</span></li>
+            <li><code>Partitions/</code> — <span data-i18n="priv.partitions">browser sessions of each account and isolated app</span></li>
+          </ul>
+          <p class="small muted" data-i18n="priv.reset">To start from scratch, close the app and delete this folder (this signs you out of everything).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEVELOPERS -->
+    <section class="section" id="developers">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-i18n="dev.eyebrow">For developers</p>
+          <h2 data-i18n="dev.title">Build it from source</h2>
+          <p class="muted" data-i18n-html="dev.text">Requires <strong>Node.js ≥ 22</strong> and <strong>Go ≥ 1.24</strong>. Contributions, issues and new catalog apps, themes or languages are welcome.</p>
+          <div class="stack">
+            <div class="stack-item"><span>Electron</span><small data-i18n="dev.shell">Desktop shell</small></div>
+            <div class="stack-item"><span>Angular</span><small data-i18n="dev.ui">Interface</small></div>
+            <div class="stack-item"><span>Go</span><small data-i18n="dev.backend">Backend (stdlib only)</small></div>
+            <div class="stack-item"><span>JSON</span><small data-i18n="dev.storage">Local storage</small></div>
+          </div>
+          <div class="row-links">
+            <a class="btn btn-ghost" href="https://github.com/Lobow/FlameWolfChannels" target="_blank" rel="noopener"><svg class="icon"><use href="#i-code"/></svg><span data-i18n="dev.repo">Repository</span></a>
+            <a class="btn btn-ghost" href="https://github.com/Lobow/FlameWolfChannels/issues" target="_blank" rel="noopener"><svg class="icon"><use href="#i-bug"/></svg><span data-i18n="dev.issues">Report an issue</span></a>
+          </div>
+        </div>
+        <div class="code code-lg">
+          <div class="code-head"><span></span><span></span><span></span><em>bash</em></div>
+<pre><code><span class="c-cmd">git clone</span> https://github.com/Lobow/FlameWolfChannels.git
+<span class="c-cmd">cd</span> FlameWolfChannels
+
+<span class="c-cmd">npm run</span> setup      <span class="c-com"># install dependencies</span>
+<span class="c-cmd">npm run</span> dev        <span class="c-com"># backend + Angular + Electron, live reload</span>
+<span class="c-cmd">npm</span> start          <span class="c-com"># full build and open the app</span>
+<span class="c-cmd">npm</span> test           <span class="c-com"># go vet + go test + Angular tests</span>
+
+<span class="c-cmd">npm run</span> dist:linux <span class="c-com"># .AppImage</span>
+<span class="c-cmd">npm run</span> dist:win   <span class="c-com"># .exe</span>
+<span class="c-cmd">npm run</span> dist:mac   <span class="c-com"># .dmg</span></code></pre>
+          <button class="copy" type="button" aria-label="Copy"><svg class="icon"><use href="#i-copy"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container narrow">
+        <header class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 data-i18n="faq.title">Frequently asked questions</h2>
+        </header>
+        <div class="faq">
+          <details>
+            <summary><span data-i18n="q1">Is it really free?</span><svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p data-i18n="a1">Yes. Flame Wolf Channels is free and open source. If it helps you, you can support development with a coffee.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="q2">Can I use two WhatsApp (or Google) accounts at once?</span><svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p data-i18n="a2">Yes. Create one account per identity, or add the same app twice with an Isolated session — each one keeps its own login.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="q3">Why does Windows or macOS warn me when I open it?</span><svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p data-i18n="a3">The builds are not code-signed yet. See the “First launch” instructions in the download section to open it safely.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="q4">Which version should I download?</span><svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p data-i18n="a4">This page detects your system and suggests the right file. Most PCs are x64; Macs with Apple Silicon (M1 or newer) use ARM64 and Intel Macs use x64.</p>
+          </details>
+          <details>
+            <summary><span data-i18n="q5">Does it send my data anywhere?</span><svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p data-i18n="a5">No. The app only talks to the websites you add. Accounts, settings and sessions are stored locally on your computer.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="section cta">
+      <div class="container cta-inner">
+        <img src="assets/logo-512.webp" alt="" width="120" height="120" loading="lazy" />
+        <h2 data-i18n="cta.title">Like the project?</h2>
+        <p data-i18n="cta.text">Star it on GitHub, share it with a friend or buy the author a coffee. Every bit helps keep the wolf burning.</p>
+        <div class="hero-cta center">
+          <a class="btn btn-fire" href="https://github.com/Lobow/FlameWolfChannels" target="_blank" rel="noopener"><svg class="icon"><use href="#i-star"/></svg><span data-i18n="cta.star">Star on GitHub</span></a>
+          <a class="btn btn-ghost" href="https://github.com/sponsors/Lobow" target="_blank" rel="noopener"><svg class="icon"><use href="#i-heart"/></svg><span data-i18n="cta.coffee">Buy me a coffee</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/logo-96.webp" alt="" width="32" height="32" loading="lazy" />
+          <span>Flame Wolf <strong>Channels</strong></span>
+        </a>
+        <p class="muted small" data-i18n="footer.tagline">All your web apps and accounts in one window.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <div>
+          <h4 data-i18n="footer.project">Project</h4>
+          <a href="https://github.com/Lobow/FlameWolfChannels" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+          <a href="https://github.com/Lobow/FlameWolfChannels/releases" target="_blank" rel="noopener" data-i18n="footer.releases">Releases</a>
+          <a href="https://github.com/Lobow/FlameWolfChannels/issues" target="_blank" rel="noopener" data-i18n="footer.issues">Issues</a>
+        </div>
+        <div>
+          <h4 data-i18n="footer.page">On this page</h4>
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#how-it-works" data-i18n="nav.usage">How to use</a>
+          <a href="#download" data-i18n="nav.download">Download</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>
+        © <span id="year">2026</span> Flame Wolf Channels ·
+        <span data-i18n="footer.made">Made by</span>
+        <a class="author" href="https://github.com/Lobow/" target="_blank" rel="noopener author">Felipe - Lobão</a>
+      </p>
+      <p class="muted small"><span data-i18n="footer.credits">Brand icons in the app:</span> <a href="https://www.flaticon.com/uicons" target="_blank" rel="noopener">UIcons by Flaticon</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
